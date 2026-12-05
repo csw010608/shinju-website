@@ -1,0 +1,121 @@
+{
+  "_readme": "사이트 공통 설정과 콘텐츠. 수정 후 저장하면 바로 반영됩니다. verified=false 항목은 공개 전 발주자 확인이 필요합니다.",
+  "settings": {
+    "previewMode": true,
+    "previewNotice": "개발 프리뷰 · 2023년 카탈로그 기반 자료는 검증 전 상태입니다.",
+    "contactEndpoint": "",
+    "contactEndpointNote": "Formspree·Netlify Forms·자체 서버 등 승인된 폼 수신 주소를 입력하면 문의가 실제로 전송됩니다. 비워 두면 '문의 전송 미연동' 상태로 표시됩니다.",
+    "siteUrl": "https://shinju.co.kr"
+  },
+  "company": {
+    "nameKo": "신주기업㈜",
+    "brand": "SHINJU",
+    "descriptor": "ELECTRICAL & ENERGY SOLUTIONS",
+    "address": "경기도 평택시 진위면 진위서로 170",
+    "tel": "031-611-8269",
+    "fax": "031-667-4704",
+    "email": "",
+    "businessNumber": "",
+    "ceo": "",
+    "founded": "",
+    "verified": false,
+    "source": "2023년 Zephyros 카탈로그 후면 기재 정보 — 공개 전 재확인 필요"
+  },
+  "values": [
+    { "en": "HERITAGE", "ko": "전기배선기구 제조로 쌓아 온 경험" },
+    { "en": "ENGINEERING", "ko": "사출성형과 자동화 조립 기반의 제조 기술" },
+    { "en": "QUALITY", "ko": "현장에서 신뢰받는 제품을 위한 품질 관리" },
+    { "en": "SUSTAINABILITY", "ko": "신재생에너지 분야의 새로운 가능성 모색" }
+  ],
+  "businessAreas": [
+    {
+      "id": "electrical",
+      "en": "ELECTRICAL SOLUTIONS",
+      "ko": "전기배선기구",
+      "brand": "SJ ELECOM",
+      "tag": "핵심 사업",
+      "summary": "건축용 스위치 및 콘센트부터 산업용 플러그, 콘센트, 개폐기구, 배선 부속자재까지.",
+      "image": "assets/img/electrical/01-wall-switches.jpg",
+      "href": "business/electrical/"
+    },
+    {
+      "id": "manufacturing",
+      "en": "MANUFACTURING",
+      "ko": "제조역량",
+      "brand": "SHINJU",
+      "tag": "제조 기반",
+      "summary": "사출성형 및 자동화 조립설비를 기반으로 축적해 온 제조 경험을 소개합니다.",
+      "image": "assets/img/manufacturing/05-factory.jpg",
+      "href": "business/manufacturing/"
+    },
+    {
+      "id": "energy",
+      "en": "RENEWABLE ENERGY",
+      "ko": "신재생에너지",
+      "brand": "Zephyros",
+      "tag": "사업개발",
+      "summary": "풍력과 태양광을 결합한 Zephyros 하이브리드 가로등 발전 시스템 및 신재생에너지 사업개발 이력을 소개합니다.",
+      "image": "assets/img/zephyros/01-cover.jpg",
+      "href": "business/energy/"
+    }
+  ],
+  "facilities": [
+    { "image": "assets/img/manufacturing/01-factory.jpg", "title": "사출성형 설비", "caption": "사출성형기 전경 (설비 표기: WOOJIN PLAIMM TB160G5)" },
+    { "image": "assets/img/manufacturing/05-factory.jpg", "title": "자동화 조립 라인", "caption": "자동화 조립 라인 전경" },
+    { "image": "assets/img/manufacturing/02-factory.jpg", "title": "자동화 조립 공정", "caption": "자동화 조립 공정 클로즈업" },
+    { "image": "assets/img/manufacturing/03-factory.jpg", "title": "조립설비 상세", "caption": "자동화 조립설비 상세" },
+    { "image": "assets/img/manufacturing/04-factory.jpg", "title": "부품 조립 공정", "caption": "자동화 부품 조립 공정 상세" }
+  ],
+  "zephyros": {
+    "nameKo": "제피로스",
+    "status": "development_intro_only",
+    "statusLabel": "신재생에너지 사업개발 분야 · 현재 공급 여부 확인 중",
+    "components": [
+      { "title": "수직축 소형 풍력", "desc": "터보·블레이드 조합형 수직축 풍력 발전 유닛", "image": "assets/img/zephyros/turbine-unit.jpg" },
+      { "title": "태양광 모듈", "desc": "풍력과 함께 구성되는 태양광 발전 모듈", "image": "" },
+      { "title": "LED 조명", "desc": "가로등·보안등 용도의 LED 조명 모듈", "image": "" },
+      { "title": "CCTV", "desc": "가로등 일체형 영상 감시 구성", "image": "" },
+      { "title": "발전 컨트롤러", "desc": "발전 전력을 제어하는 컨트롤러", "image": "assets/img/zephyros/controller.jpg" },
+      { "title": "독립형 축전 시스템", "desc": "리튬이온 배터리 기반 축전 구성", "image": "assets/img/zephyros/battery-module.jpg" }
+    ],
+    "configurations": [
+      { "title": "계통연계형", "desc": "점등 및 송전 시스템으로 소개된 구성 (카탈로그 표기)" },
+      { "title": "독립형", "desc": "점등 및 축전 시스템으로 소개된 구성 (카탈로그 표기)" }
+    ],
+    "applications": ["공원·산책로", "공공시설", "조경 공간", "산업시설"],
+    "catalogSpecs": {
+      "publicStatus": "hold",
+      "sourceYear": 2023,
+      "rows": [
+        ["소형 풍력발전기", "1kW급"],
+        ["태양광 모듈", "60W"],
+        ["LED 모듈", "50W"],
+        ["CCTV", "128GB, 2MP"],
+        ["독립형 배터리", "47.19V, 25Ah (리튬이온)"],
+        ["발전 컨트롤러", "MPPT 트랙 포인트 설정 가능 (기재)"],
+        ["시스템 구성", "계통연계형 / 독립형"]
+      ]
+    },
+    "references": {
+      "publicStatus": "internal",
+      "note": "2023 카탈로그 설치사례 6건은 귀속·사진 사용권·설치연도 확인 전까지 사이트에 표시하지 않습니다. 원본: 전달 패키지 assets/zephyros/10-references.jpg"
+    }
+  },
+  "projects": [],
+  "resources": [
+    { "id": "catalog-electrical", "title": "전기배선기구 제품 카탈로그", "type": "카탈로그", "file": "", "approved": false },
+    { "id": "drawings", "title": "제품 외형치수 도면", "type": "기술도면", "file": "", "approved": false },
+    { "id": "spec-sheets", "title": "제품 규격서", "type": "규격서", "file": "", "approved": false },
+    { "id": "certificates", "title": "제품 인증서", "type": "인증서", "file": "", "approved": false },
+    { "id": "catalog-zephyros", "title": "Zephyros 소개 자료", "type": "카탈로그", "file": "", "approved": false }
+  ],
+  "inquiryTypes": [
+    { "id": "quote", "label": "제품 견적" },
+    { "id": "trade", "label": "대량납품·신규 거래" },
+    { "id": "dealer", "label": "대리점" },
+    { "id": "energy", "label": "에너지 사업 협력" },
+    { "id": "manufacturing", "label": "제조 기술협력" },
+    { "id": "resource", "label": "자료 요청" },
+    { "id": "etc", "label": "기타" }
+  ]
+}

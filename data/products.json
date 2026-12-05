@@ -1,0 +1,628 @@
+{
+  "_readme": "제품 데이터. publicStatus: public(항상 공개) | hold(프리뷰 모드에서만 표시) | hidden(표시 안 함). verificationStatus가 verified가 아니면 사양은 프리뷰 모드에서만 \"검증 전\" 표시와 함께 보입니다. 단가·원가는 넣지 마세요.",
+  "fields": {
+    "id": "고유 ID",
+    "slug": "URL용 영문 식별자",
+    "category": "categories의 id",
+    "ratings": "카탈로그 정격 표기 목록",
+    "dimensions": "외형치수 (확인 시 입력)",
+    "certification": "인증 (확인 시 입력, 예: [\"KC ...\"])",
+    "imagePaths": "제품 사진 경로",
+    "drawingPaths": "도면 경로",
+    "downloads": "승인된 다운로드 파일 [{title,file}]"
+  },
+  "categories": [
+    {
+      "id": "switch",
+      "nameKo": "건축용 스위치",
+      "nameEn": "Wiring Switches",
+      "desc": "건축물 실내 배선용 벽면 스위치 제품군",
+      "image": "assets/img/electrical/01-wall-switches.jpg"
+    },
+    {
+      "id": "socket",
+      "nameKo": "일반·커버형 콘센트",
+      "nameEn": "Sockets & Covered Sockets",
+      "desc": "매입 접지 콘센트 및 커버형 콘센트 제품군",
+      "image": "assets/img/electrical/13-covered-sockets.webp"
+    },
+    {
+      "id": "industrial-plug",
+      "nameKo": "산업용 플러그",
+      "nameEn": "Industrial Plugs",
+      "desc": "산업현장용 다극 플러그 제품군",
+      "image": "assets/img/electrical/10-industrial-plugs.jpeg"
+    },
+    {
+      "id": "industrial-socket",
+      "nameKo": "산업용 콘센트",
+      "nameEn": "Industrial Sockets",
+      "desc": "매입형·노출형 산업용 콘센트 제품군",
+      "image": "assets/img/electrical/05-industrial-sockets.jpeg"
+    },
+    {
+      "id": "knife-switch",
+      "nameKo": "커버나이프 스위치",
+      "nameEn": "Covered Knife Switches",
+      "desc": "단투·쌍투 커버나이프 스위치 제품군 (실물 사진 추가 예정)",
+      "image": "assets/img/electrical/12-knife-switch-spec.jpeg"
+    },
+    {
+      "id": "accessories",
+      "nameKo": "플레이트 및 부속자재",
+      "nameEn": "Plates & Accessories",
+      "desc": "플러시·원형 홀·사각 홀 플레이트 등 배선 부속자재",
+      "image": "assets/img/electrical/06-round-plates.webp"
+    }
+  ],
+  "products": [
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 홈페이지 이미지",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "wall-switch",
+      "category": "switch",
+      "nameKo": "건축용 벽면 스위치",
+      "summary": "1구·다구 구성의 건축용 벽면 스위치 제품군입니다.",
+      "imagePaths": [
+        "assets/img/electrical/01-wall-switches.jpg"
+      ],
+      "drawingPaths": [],
+      "model": null,
+      "ratings": [],
+      "ratedCurrentA": null,
+      "ratedVoltageV": null,
+      "poles": null,
+      "mounting": null,
+      "slug": "wall-switch"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "sj-c7503",
+      "category": "socket",
+      "nameKo": "매입 접지 1구 콘센트",
+      "model": "SJ-C7503",
+      "ratedCurrentA": 16,
+      "ratedVoltageV": 250,
+      "poles": 2,
+      "mounting": "매입형",
+      "ratings": [
+        "2P 16A 250V"
+      ],
+      "summary": "기존 카탈로그에 2P16A250V로 표기된 매입 접지 콘센트입니다.",
+      "imagePaths": [
+        "assets/img/electrical/02-covered-sockets-spec.jpeg"
+      ],
+      "imageNote": "카탈로그 묶음 이미지 — 모델별 개별 사진 확인 필요",
+      "drawingPaths": [],
+      "slug": "sj-c7503"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "sj-c7504",
+      "category": "socket",
+      "nameKo": "매입 접지 2구 콘센트",
+      "model": "SJ-C7504",
+      "ratedCurrentA": 16,
+      "ratedVoltageV": 250,
+      "poles": 2,
+      "mounting": "매입형",
+      "ratings": [
+        "2P 16A 250V"
+      ],
+      "summary": "기존 카탈로그에 2P16A250V로 표기된 매입 접지 콘센트입니다.",
+      "imagePaths": [
+        "assets/img/electrical/02-covered-sockets-spec.jpeg"
+      ],
+      "imageNote": "카탈로그 묶음 이미지 — 모델별 개별 사진 확인 필요",
+      "drawingPaths": [],
+      "slug": "sj-c7504"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "sj-c7506",
+      "category": "socket",
+      "nameKo": "매입 접지 2구 콘센트",
+      "model": "SJ-C7506",
+      "ratedCurrentA": 16,
+      "ratedVoltageV": 250,
+      "poles": 2,
+      "mounting": "매입형",
+      "ratings": [
+        "2P 16A 250V"
+      ],
+      "summary": "기존 카탈로그에 2P16A250V로 표기된 매입 접지 콘센트입니다.",
+      "imagePaths": [
+        "assets/img/electrical/02-covered-sockets-spec.jpeg"
+      ],
+      "imageNote": "카탈로그 묶음 이미지 — 모델별 개별 사진 확인 필요",
+      "drawingPaths": [],
+      "slug": "sj-c7506"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "sj-c7701",
+      "category": "socket",
+      "nameKo": "매입 접지 2구 콘센트",
+      "model": "SJ-C7701",
+      "ratedCurrentA": 16,
+      "ratedVoltageV": 250,
+      "poles": 2,
+      "mounting": "매입형",
+      "ratings": [
+        "2P 16A 250V"
+      ],
+      "summary": "기존 카탈로그에 2P16A250V로 표기된 매입 접지 콘센트입니다.",
+      "imagePaths": [
+        "assets/img/electrical/02-covered-sockets-spec.jpeg"
+      ],
+      "imageNote": "카탈로그 묶음 이미지 — 모델별 개별 사진 확인 필요",
+      "drawingPaths": [],
+      "slug": "sj-c7701"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "covered-socket",
+      "category": "socket",
+      "nameKo": "커버형 콘센트",
+      "summary": "물 유입 방지 구조의 커버를 갖춘 콘센트 제품군입니다. (카탈로그 설명 자료)",
+      "imagePaths": [
+        "assets/img/electrical/13-covered-sockets.webp",
+        "assets/img/electrical/14-socket-cover-feature.webp"
+      ],
+      "drawingPaths": [],
+      "model": null,
+      "ratings": [],
+      "ratedCurrentA": null,
+      "ratedVoltageV": null,
+      "poles": null,
+      "mounting": null,
+      "slug": "covered-socket"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "plug",
+      "category": "industrial-plug",
+      "nameKo": "플러그 제품군",
+      "summary": "2구·다극 플러그 제품군입니다.",
+      "imagePaths": [
+        "assets/img/electrical/03-plugs.jpeg"
+      ],
+      "drawingPaths": [],
+      "model": null,
+      "ratings": [],
+      "ratedCurrentA": null,
+      "ratedVoltageV": null,
+      "poles": null,
+      "mounting": null,
+      "slug": "plug"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "plug-3p20a",
+      "category": "industrial-plug",
+      "nameKo": "산업용 플러그 3P20A",
+      "ratings": [
+        "3P20A"
+      ],
+      "summary": "카탈로그 외형치수 도면에 3P20A로 표기된 산업용 플러그입니다.",
+      "imagePaths": [
+        "assets/img/electrical/10-industrial-plugs.jpeg"
+      ],
+      "drawingPaths": [
+        "assets/img/electrical/11-plug-drawings.jpeg"
+      ],
+      "imageNote": "제품군 대표 이미지 — 정격별 사진 대응 확인 필요",
+      "model": null,
+      "ratedCurrentA": null,
+      "ratedVoltageV": null,
+      "poles": null,
+      "mounting": null,
+      "slug": "plug-3p20a"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "plug-3p30a",
+      "category": "industrial-plug",
+      "nameKo": "산업용 플러그 3P30A",
+      "ratings": [
+        "3P30A"
+      ],
+      "summary": "카탈로그 외형치수 도면에 3P30A로 표기된 산업용 플러그입니다.",
+      "imagePaths": [
+        "assets/img/electrical/10-industrial-plugs.jpeg"
+      ],
+      "drawingPaths": [
+        "assets/img/electrical/11-plug-drawings.jpeg"
+      ],
+      "imageNote": "제품군 대표 이미지 — 정격별 사진 대응 확인 필요",
+      "model": null,
+      "ratedCurrentA": null,
+      "ratedVoltageV": null,
+      "poles": null,
+      "mounting": null,
+      "slug": "plug-3p30a"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "plug-4p20a",
+      "category": "industrial-plug",
+      "nameKo": "산업용 플러그 4P20A",
+      "ratings": [
+        "4P20A"
+      ],
+      "summary": "카탈로그 외형치수 도면에 4P20A로 표기된 산업용 플러그입니다.",
+      "imagePaths": [
+        "assets/img/electrical/10-industrial-plugs.jpeg"
+      ],
+      "drawingPaths": [
+        "assets/img/electrical/11-plug-drawings.jpeg"
+      ],
+      "imageNote": "제품군 대표 이미지 — 정격별 사진 대응 확인 필요",
+      "model": null,
+      "ratedCurrentA": null,
+      "ratedVoltageV": null,
+      "poles": null,
+      "mounting": null,
+      "slug": "plug-4p20a"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "industrial-socket-surface",
+      "category": "industrial-socket",
+      "nameKo": "산업용 콘센트",
+      "summary": "산업현장용 콘센트 제품군입니다.",
+      "imagePaths": [
+        "assets/img/electrical/05-industrial-sockets.jpeg"
+      ],
+      "drawingPaths": [],
+      "model": null,
+      "ratings": [],
+      "ratedCurrentA": null,
+      "ratedVoltageV": null,
+      "poles": null,
+      "mounting": null,
+      "slug": "industrial-socket-surface"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "recessed-socket-3p50a",
+      "category": "industrial-socket",
+      "nameKo": "매입 3P50A 콘센트",
+      "ratings": [
+        "3P50A"
+      ],
+      "mounting": "매입형",
+      "summary": "카탈로그 외형치수 도면에 매입 3P50A로 표기된 산업용 콘센트입니다.",
+      "imagePaths": [
+        "assets/img/electrical/07-recessed-sockets.webp"
+      ],
+      "drawingPaths": [
+        "assets/img/electrical/08-socket-3p50a-drawing.webp"
+      ],
+      "imageNote": "매입형 제품군 이미지",
+      "model": null,
+      "ratedCurrentA": null,
+      "ratedVoltageV": null,
+      "poles": null,
+      "slug": "recessed-socket-3p50a"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "recessed-socket-4p20a",
+      "category": "industrial-socket",
+      "nameKo": "매입 4P20A 콘센트",
+      "ratings": [
+        "4P20A"
+      ],
+      "mounting": "매입형",
+      "summary": "카탈로그 외형치수 도면에 매입 4P20A로 표기된 산업용 콘센트입니다.",
+      "imagePaths": [
+        "assets/img/electrical/07-recessed-sockets.webp"
+      ],
+      "drawingPaths": [
+        "assets/img/electrical/09-socket-4p20a-locking-drawing.webp"
+      ],
+      "imageNote": "매입형 제품군 이미지",
+      "model": null,
+      "ratedCurrentA": null,
+      "ratedVoltageV": null,
+      "poles": null,
+      "slug": "recessed-socket-4p20a"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "recessed-socket-locking",
+      "category": "industrial-socket",
+      "nameKo": "매입 걸림형 콘센트",
+      "mounting": "매입형",
+      "summary": "카탈로그 외형치수 도면에 매입 걸림형으로 표기된 산업용 콘센트입니다.",
+      "imagePaths": [
+        "assets/img/electrical/07-recessed-sockets.webp"
+      ],
+      "drawingPaths": [
+        "assets/img/electrical/09-socket-4p20a-locking-drawing.webp"
+      ],
+      "imageNote": "매입형 제품군 이미지",
+      "model": null,
+      "ratings": [],
+      "ratedCurrentA": null,
+      "ratedVoltageV": null,
+      "poles": null,
+      "slug": "recessed-socket-locking"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "knife-2p-st",
+      "category": "knife-switch",
+      "nameKo": "커버나이프 스위치 2P 단투",
+      "ratings": [
+        "2P 단투 30A",
+        "2P 단투 60A",
+        "2P 단투 100A"
+      ],
+      "summary": "카탈로그 규격표에 2P 단투 30A/60A/100A로 표기된 커버나이프 스위치입니다.",
+      "imagePaths": [],
+      "drawingPaths": [
+        "assets/img/electrical/12-knife-switch-spec.jpeg"
+      ],
+      "imageNote": "실물 사진 추가 필요",
+      "model": null,
+      "ratedCurrentA": null,
+      "ratedVoltageV": null,
+      "poles": null,
+      "mounting": null,
+      "slug": "knife-2p-st"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "knife-3p-st",
+      "category": "knife-switch",
+      "nameKo": "커버나이프 스위치 3P 단투",
+      "ratings": [
+        "3P 단투 30A",
+        "3P 단투 60A",
+        "3P 단투 100A",
+        "3P 단투 300A"
+      ],
+      "summary": "카탈로그 규격표에 3P 단투 30A/60A/100A/300A로 표기된 커버나이프 스위치입니다.",
+      "imagePaths": [],
+      "drawingPaths": [
+        "assets/img/electrical/12-knife-switch-spec.jpeg"
+      ],
+      "imageNote": "실물 사진 추가 필요",
+      "model": null,
+      "ratedCurrentA": null,
+      "ratedVoltageV": null,
+      "poles": null,
+      "mounting": null,
+      "slug": "knife-3p-st"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "knife-2p-dt",
+      "category": "knife-switch",
+      "nameKo": "커버나이프 스위치 2P 쌍투",
+      "ratings": [
+        "2P 쌍투 30A",
+        "2P 쌍투 60A",
+        "2P 쌍투 100A"
+      ],
+      "summary": "카탈로그 규격표에 2P 쌍투 30A/60A/100A로 표기된 커버나이프 스위치입니다.",
+      "imagePaths": [],
+      "drawingPaths": [
+        "assets/img/electrical/12-knife-switch-spec.jpeg"
+      ],
+      "imageNote": "실물 사진 추가 필요",
+      "model": null,
+      "ratedCurrentA": null,
+      "ratedVoltageV": null,
+      "poles": null,
+      "mounting": null,
+      "slug": "knife-2p-dt"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "knife-3p-dt",
+      "category": "knife-switch",
+      "nameKo": "커버나이프 스위치 3P 쌍투",
+      "ratings": [
+        "3P 쌍투 30A",
+        "3P 쌍투 60A",
+        "3P 쌍투 100A",
+        "3P 쌍투 300A"
+      ],
+      "summary": "카탈로그 규격표에 3P 쌍투 30A/60A/100A/300A로 표기된 커버나이프 스위치입니다.",
+      "imagePaths": [],
+      "drawingPaths": [
+        "assets/img/electrical/12-knife-switch-spec.jpeg"
+      ],
+      "imageNote": "실물 사진 추가 필요",
+      "model": null,
+      "ratedCurrentA": null,
+      "ratedVoltageV": null,
+      "poles": null,
+      "mounting": null,
+      "slug": "knife-3p-dt"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "flush-plate",
+      "category": "accessories",
+      "nameKo": "플러시 플레이트",
+      "summary": "대각 1개용·2개용 플러시 플레이트입니다.",
+      "imagePaths": [],
+      "drawingPaths": [
+        "assets/img/electrical/04-flush-plate-drawing.webp"
+      ],
+      "imageNote": "실물 사진 추가 필요",
+      "model": null,
+      "ratings": [],
+      "ratedCurrentA": null,
+      "ratedVoltageV": null,
+      "poles": null,
+      "mounting": null,
+      "slug": "flush-plate"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "round-hole-plate",
+      "category": "accessories",
+      "nameKo": "원형 홀 플레이트",
+      "summary": "원형 홀 플레이트 제품군입니다.",
+      "imagePaths": [
+        "assets/img/electrical/06-round-plates.webp"
+      ],
+      "drawingPaths": [],
+      "model": null,
+      "ratings": [],
+      "ratedCurrentA": null,
+      "ratedVoltageV": null,
+      "poles": null,
+      "mounting": null,
+      "slug": "round-hole-plate"
+    },
+    {
+      "dimensions": null,
+      "certification": null,
+      "source": "기존 카탈로그 표기 (2023년경)",
+      "verificationStatus": "historical_unverified",
+      "publicStatus": "hold",
+      "availability": "unknown",
+      "updatedAt": "2026-12-05",
+      "id": "square-hole-plate",
+      "category": "accessories",
+      "nameKo": "사각 홀 플레이트",
+      "summary": "사각 홀 플레이트 제품군입니다.",
+      "imagePaths": [
+        "assets/img/electrical/15-square-plates.jpeg"
+      ],
+      "drawingPaths": [],
+      "model": null,
+      "ratings": [],
+      "ratedCurrentA": null,
+      "ratedVoltageV": null,
+      "poles": null,
+      "mounting": null,
+      "slug": "square-hole-plate"
+    }
+  ]
+}

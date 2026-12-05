@@ -1,0 +1,5 @@
+# 개발 프리뷰: 모든 검색 엔진 수집 차단
+# 운영 배포 시 아래 두 줄을 "Allow: /" 로 바꾸고 Sitemap 줄의 주석을 해제하세요.
+User-agent: *
+Disallow: /
+# Sitemap: https://shinju.co.kr/sitemap.xml
