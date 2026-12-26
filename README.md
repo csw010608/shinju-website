@@ -39,6 +39,7 @@ shinju-website/
 ├─ contact/                       문의하기 (?type=quote|trade|dealer|energy|manufacturing|resource|etc&model=...)
 ├─ privacy/                       개인정보처리방침 (초안)
 ├─ 404.html · robots.txt · sitemap.xml
+├─ netlify.toml                   Netlify 배포 설정
 ├─ data/
 │  ├─ site.json                   회사정보·사업영역·설비·Zephyros·자료실·문의유형·설정
 │  └─ products.json               제품 카테고리 및 제품
@@ -109,14 +110,33 @@ shinju-website/
 
 빌드가 없으므로 폴더 전체를 올리면 됩니다.
 
-### GitHub Pages
+### Netlify (이전 예정 호스팅)
+배포 설정은 저장소 루트의 `netlify.toml` 에 있습니다. 화면에서 빌드 값을 따로 입력할 필요가 없습니다.
+
+**1단계. 저장소 연결 (도메인과 무관하게 바로 가능)**
+1. https://app.netlify.com/start/git 접속 → **Connect GitHub** → GitHub 권한 화면에서 승인.
+   저장소 범위를 물으면 `Only select repositories` 에서 `shinju-website` 만 선택합니다.
+2. `csw010608/shinju-website` 선택 → Branch `main`, Build command 비움, Publish directory `.` 확인 → 배포.
+3. 새 프로젝트는 비공개로 시작할 수 있습니다. 외부에 보이게 하려면 프로젝트의 공개 설정(Project visibility)을 Public으로 바꿉니다.
+4. `https://<프로젝트명>.netlify.app` 에서 메인, 제품 목록, 제품 상세, 없는 주소(404)를 확인합니다.
+
+이후 `main` 에 반영되는 변경은 자동으로 배포됩니다.
+
+**2단계. 도메인 전환 (1단계 확인 후)**
+1. 프로젝트 → Domain management → Add a domain → Add a domain you already own → `shinju.co.kr`.
+2. Netlify 팀의 Domains → `shinju.co.kr` 에서 GitHub Pages용 레코드(`@` A `185.199.108~111.153`, `www` CNAME `csw010608.github.io`)를 Netlify 프로젝트용 레코드로 교체합니다. 다른 레코드(MX, TXT 등)가 있으면 건드리지 않습니다.
+3. 도메인 등록업체(아사달)의 네임서버가 `dns1~dns4.p07.nsone.net` 으로 레지스트리에 등록되어 있어야 접속됩니다. 확인: https://rdap.kisa.or.kr/domain/shinju.co.kr (`inactive` 이면 미등록)
+4. HTTPS 인증서 발급과 `https://shinju.co.kr`, `https://www.shinju.co.kr` 접속을 확인합니다.
+
+**3단계. GitHub Pages 정리 (2단계 확인 후)**
+- Settings → Pages 를 끄고 `CNAME`, `.nojekyll` 을 삭제합니다. 그 전까지는 되돌릴 수 있도록 그대로 둡니다.
+
+### GitHub Pages (현재 설정, 이전 완료 전까지 유지)
 1. GitHub에 비공개/공개 저장소를 만들고 이 폴더를 push.
 2. Settings → Pages → Source: `Deploy from a branch`, Branch: `main` / `(root)`.
 3. `https://<계정>.github.io/<저장소>/` 로 열립니다. 모든 경로가 상대경로라 하위 경로에서도 동작합니다(단, 404 페이지는 도메인 루트 배포 기준).
 4. 저장소 루트의 `.nojekyll` 파일은 그대로 두세요.
 
-### Netlify / Cloudflare Pages / Vercel
-- 새 사이트 → 이 저장소 연결(또는 폴더 드래그 앤 드롭) → Build command 비움, Publish directory `.` (루트).
 
 ### 일반 웹호스팅(FTP)
 - 폴더 내용을 웹 루트(`public_html` 등)에 업로드.
